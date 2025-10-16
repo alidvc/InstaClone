@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "7A4DC77F-38E2-420A-8C84-1C4D55385A00"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2380107B-B5F1-420F-88B0-36A3E783E3E6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "instaClone/Core/Profile/View/EditProfileView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "14"
+            endingLineNumber = "14"
+            landmarkName = "EditProfileView"
+            landmarkType = "14">
+            <Locations>
+               <Location
+                  uuid = "2380107B-B5F1-420F-88B0-36A3E783E3E6 - b4324a66030e2d8a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "property wrapper backing initializer of instaClone.EditProfileView.viewModel : instaClone.EditProfileViewModel"
+                  moduleName = "instaClone.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/alideveci/Desktop/Dosyalar/instaClone/instaClone/Core/Profile/View/EditProfileView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "2380107B-B5F1-420F-88B0-36A3E783E3E6 - d862bdaff29ff9a6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "instaClone.EditProfileView.viewModel.getter : instaClone.EditProfileViewModel"
+                  moduleName = "instaClone.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/alideveci/Desktop/Dosyalar/instaClone/instaClone/Core/Profile/View/EditProfileView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "2380107B-B5F1-420F-88B0-36A3E783E3E6 - 30901786c8facc4a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "instaClone.EditProfileView.$viewModel.getter : SwiftUI.ObservedObject&lt;instaClone.EditProfileViewModel&gt;.Wrapper"
+                  moduleName = "instaClone.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/alideveci/Desktop/Dosyalar/instaClone/instaClone/Core/Profile/View/EditProfileView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "14"
+                  endingLineNumber = "14">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
